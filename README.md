@@ -1,6 +1,8 @@
 # Multimodal-RAG #
 Hands-on tutorials on building a multimodal RAG.
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. All eight parts of this series can be read there, starting with [Building Multimodal RAG Application #1: Introduction](https://todatabeyond.com/blog/building-multimodal-rag-application-1-introduction).
+
 ![multimodal_RAG](https://github.com/user-attachments/assets/fa35d875-9eff-4f5d-bed4-d7ffa73c7b5f)
 
 |Topic |Blog| Notebook| Youtube Video |
